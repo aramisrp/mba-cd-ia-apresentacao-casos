@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "data_hora": "2026-06-23T09:01:00",
+    "texto": "Estou há duas semanas tentando receber o meu benefício do INSS que foi bloqueado sem qualquer aviso prévio. Isso é um absurdo! Vou entrar com uma ação judicial por danos morais caso não resolvam isso imediatamente. É um direito meu garantido pela Constituição!",
+    "categoria": "Benefício",
+    "orgao": "INSS"
+  },
+  {
+    "id": 2,
+    "data_hora": "2026-06-23T09:05:12",
+    "texto": "Bom dia. Gostaria de saber quais são os documentos necessários para fazer a renovação do meu cadastro no portal único do cidadão. Fiquei em dúvida se precisa de comprovante de residência atualizado.",
+    "categoria": "Atendimento",
+    "orgao": "Geral"
+  },
+  {
+    "id": 3,
+    "data_hora": "2026-06-23T09:12:45",
+    "texto": "O aplicativo do Procon está apresentando erro de conexão toda vez que tento anexar a nota fiscal da compra. Fica carregando infinitamente e depois o app fecha sozinho. Preciso registrar minha reclamação formal contra a loja.",
+    "categoria": "Site/App",
+    "orgao": "Procon"
+  },
+  {
+    "id": 4,
+    "data_hora": "2026-06-23T09:15:30",
+    "texto": "Fui cobrado duas vezes pelo mesmo serviço de emissão de certidão no site da Receita Federal. O pagamento foi feito via PIX, tenho os dois comprovantes. Exijo o estorno imediato do valor pago em duplicidade, ou entrarei com uma representação formal junto ao Ministério Público.",
+    "categoria": "Financeiro",
+    "orgao": "Receita Federal"
+  },
+  {
+    "id": 5,
+    "data_hora": "2026-06-23T09:22:18",
+    "texto": "O atendimento na agência física de saúde hoje de manhã foi excelente. A atendente Joana foi muito prestativa e atenciosa, resolveu o meu problema com a marcação de consulta em menos de 10 minutos. Parabéns pelo serviço público de qualidade!",
+    "categoria": "Atendimento",
+    "orgao": "Saúde"
+  },
+  {
+    "id": 6,
+    "data_hora": "2026-06-23T09:30:00",
+    "texto": "Vocês estão retendo o meu pagamento de forma totalmente indevida. Isso configura apropriação indébita e enriquecimento ilícito do Estado! Se o dinheiro não estiver na minha conta até o final do dia, meu advogado vai acionar a Justiça Federal amanhã cedo. Fiquem avisados.",
+    "categoria": "Financeiro",
+    "orgao": "Geral"
+  },
+  {
+    "id": 7,
+    "data_hora": "2026-06-23T09:35:44",
+    "texto": "Sugiro que incluam uma opção de busca avançada por palavras-chave na página de perguntas frequentes (FAQ) do site. Ajudaria muito a tirar dúvidas rápidas sem precisar abrir chamados de suporte técnico.",
+    "categoria": "Site/App",
+    "orgao": "Geral"
+  },
+  {
+    "id": 8,
+    "data_hora": "2026-06-23T09:42:15",
+    "texto": "Gostaria de registrar uma reclamação contra a falta de medicamentos essenciais na farmácia popular da minha região. Fui lá três vezes esta semana e sempre dizem que está em falta. É um desrespeito com a saúde pública do cidadão.",
+    "categoria": "Outros",
+    "orgao": "Saúde"
+  },
+  {
+    "id": 9,
+    "data_hora": "2026-06-23T09:48:50",
+    "texto": "Meu processo de isenção fiscal está parado na secretaria de fazenda desde janeiro sem qualquer justificativa legal. O prazo por lei já estourou há meses. Caso não haja um parecer em 48 horas, vou impetrar um Mandado de Segurança contra o secretário. Isso é prevaricação!",
+    "categoria": "Benefício",
+    "orgao": "Receita Federal"
+  },
+  {
+    "id": 10,
+    "data_hora": "2026-06-23T09:55:03",
+    "texto": "Não consigo alterar o meu e-mail cadastrado no sistema. Toda vez que insiro o novo e-mail e clico em salvar, aparece uma mensagem de erro genérica dizendo 'serviço indisponível no momento'. Por favor, poderiam atualizar o meu cadastro manualmente?",
+    "categoria": "Site/App",
+    "orgao": "Geral"
+  }
+]
